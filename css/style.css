@@ -1060,3 +1060,6 @@ hr.rule {
   text-underline-offset: 0.2em;
 }
 .wiki-see-also a:hover { opacity: 0.75; }
+
+/* ---------- 문서 본문 색상 통일 (진한 색) ---------- */
+.wiki-article p { color: var(--text); }
