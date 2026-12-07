@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>비이상주의보 — 학사 일정</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="site-header-text">
+    <a href="index.html" class="site-title">비이상주의보</a>
+  </div>
+  <button class="menu-btn" aria-label="메뉴 열기">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main class="content">
+  <div class="page-wrap">
+
+    <div class="wiki-titleband">
+      <div class="wiki-title-group">
+        <div class="wiki-title-text">
+          <p class="wiki-kr">학사 일정</p>
+          <p class="wiki-en">ACADEMIC CALENDAR</p>
+        </div>
+      </div>
+    </div>
+
+    <!--
+      일정 추가 방법:
+      원하는 날짜 칸(data-date="2027-01-05" 처럼 날짜가 적힌 칸)의
+      <ul class="cal-events"></ul> 안에 아래 한 줄을 넣으면 됩니다.
+
+        <li class="cal-event">일정 이름</li>
+        <li class="cal-event is-key">강조할 일정</li>   ← 짙은 색 강조
+        <li class="cal-event is-holiday">공휴일</li>    ← 날짜 숫자가 붉게 표시됨
+    -->
+
+    <div class="calendar" data-calendar>
+      <div class="cal-nav">
+        <button type="button" class="cal-nav-btn" data-cal-prev aria-label="이전 달">&#8249;</button>
+        <p class="cal-nav-label" data-cal-label>2027년 1월</p>
+        <button type="button" class="cal-nav-btn" data-cal-next aria-label="다음 달">&#8250;</button>
+      </div>
+
+      <div class="cal-track" data-cal-track tabindex="0">
+
+      <!-- ===== 2027년 1월 ===== -->
+      <section class="cal-month" id="cal-2027-01" aria-label="2027년 1월">
+        <div class="cal-month-head">
+          <p class="cal-month-year">2027</p>
+          <h2 class="cal-month-title">1월</h2>
+          <p class="cal-month-en">JANUARY</p>
+        </div>
+        <div class="cal-grid">
+          <div class="cal-dow is-sun">일</div>
+          <div class="cal-dow">월</div>
+          <div class="cal-dow">화</div>
+          <div class="cal-dow">수</div>
+          <div class="cal-dow">목</div>
+          <div class="cal-dow">금</div>
+          <div class="cal-dow is-sat">토</div>
+          <div class="cal-day is-empty"></div>
+          <div class="cal-day is-empty"></div>
+          <div class="cal-day is-empty"></div>
+          <div class="cal-day is-empty"></div>
+          <div class="cal-day is-empty"></div>
+          <div class="cal-day" data-date="2027-01-01"><span class="cal-date">1</span><ul class="cal-events"></ul></div>
+          <div class="cal-day is-sat" data-date="2027-01-02"><span class="cal-date">2</span><ul class="cal-events"></ul></div>
+          <div class="cal-day is-sun" data-date="2027-01-03"><span class="cal-date">3</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-01-04"><span class="cal-date">4</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-01-05"><span class="cal-date">5</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-01-06"><span class="cal-date">6</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-01-07"><span class="cal-date">7</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-01-08"><span class="cal-date">8</span><ul class="cal-events"></ul></div>
+          <div class="cal-day is-sat" data-date="2027-01-09"><span class="cal-date">9</span><ul class="cal-events"></ul></div>
+          <div class="cal-day is-sun" data-date="2027-01-10"><span class="cal-date">10</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-01-11"><span class="cal-date">11</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-01-12"><span class="cal-date">12</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-01-13"><span class="cal-date">13</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-01-14"><span class="cal-date">14</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-01-15"><span class="cal-date">15</span><ul class="cal-events"></ul></div>
+          <div class="cal-day is-sat" data-date="2027-01-16"><span class="cal-date">16</span><ul class="cal-events"></ul></div>
+          <div class="cal-day is-sun" data-date="2027-01-17"><span class="cal-date">17</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-01-18"><span class="cal-date">18</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-01-19"><span class="cal-date">19</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-01-20"><span class="cal-date">20</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-01-21"><span class="cal-date">21</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-01-22"><span class="cal-date">22</span><ul class="cal-events"></ul></div>
+          <div class="cal-day is-sat" data-date="2027-01-23"><span class="cal-date">23</span><ul class="cal-events"></ul></div>
+          <div class="cal-day is-sun" data-date="2027-01-24"><span class="cal-date">24</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-01-25"><span class="cal-date">25</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-01-26"><span class="cal-date">26</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-01-27"><span class="cal-date">27</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-01-28"><span class="cal-date">28</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-01-29"><span class="cal-date">29</span><ul class="cal-events"></ul></div>
+          <div class="cal-day is-sat" data-date="2027-01-30"><span class="cal-date">30</span><ul class="cal-events"></ul></div>
+          <div class="cal-day is-sun" data-date="2027-01-31"><span class="cal-date">31</span><ul class="cal-events"></ul></div>
+          <div class="cal-day is-empty"></div>
+          <div class="cal-day is-empty"></div>
+          <div class="cal-day is-empty"></div>
+          <div class="cal-day is-empty"></div>
+          <div class="cal-day is-empty"></div>
+          <div class="cal-day is-empty"></div>
+        </div>
+      </section>
+
+      <!-- ===== 2027년 2월 ===== -->
+      <section class="cal-month" id="cal-2027-02" aria-label="2027년 2월">
+        <div class="cal-month-head">
+          <p class="cal-month-year">2027</p>
+          <h2 class="cal-month-title">2월</h2>
+          <p class="cal-month-en">FEBRUARY</p>
+        </div>
+        <div class="cal-grid">
+          <div class="cal-dow is-sun">일</div>
+          <div class="cal-dow">월</div>
+          <div class="cal-dow">화</div>
+          <div class="cal-dow">수</div>
+          <div class="cal-dow">목</div>
+          <div class="cal-dow">금</div>
+          <div class="cal-dow is-sat">토</div>
+          <div class="cal-day is-empty"></div>
+          <div class="cal-day" data-date="2027-02-01"><span class="cal-date">1</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-02-02"><span class="cal-date">2</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-02-03"><span class="cal-date">3</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-02-04"><span class="cal-date">4</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-02-05"><span class="cal-date">5</span><ul class="cal-events"></ul></div>
+          <div class="cal-day is-sat" data-date="2027-02-06"><span class="cal-date">6</span><ul class="cal-events"></ul></div>
+          <div class="cal-day is-sun" data-date="2027-02-07"><span class="cal-date">7</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-02-08"><span class="cal-date">8</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-02-09"><span class="cal-date">9</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-02-10"><span class="cal-date">10</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-02-11"><span class="cal-date">11</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-02-12"><span class="cal-date">12</span><ul class="cal-events"></ul></div>
+          <div class="cal-day is-sat" data-date="2027-02-13"><span class="cal-date">13</span><ul class="cal-events"></ul></div>
+          <div class="cal-day is-sun" data-date="2027-02-14"><span class="cal-date">14</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-02-15"><span class="cal-date">15</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-02-16"><span class="cal-date">16</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-02-17"><span class="cal-date">17</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-02-18"><span class="cal-date">18</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-02-19"><span class="cal-date">19</span><ul class="cal-events"></ul></div>
+          <div class="cal-day is-sat" data-date="2027-02-20"><span class="cal-date">20</span><ul class="cal-events"></ul></div>
+          <div class="cal-day is-sun" data-date="2027-02-21"><span class="cal-date">21</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-02-22"><span class="cal-date">22</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-02-23"><span class="cal-date">23</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-02-24"><span class="cal-date">24</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-02-25"><span class="cal-date">25</span><ul class="cal-events"></ul></div>
+          <div class="cal-day" data-date="2027-02-26"><span class="cal-date">26</span><ul class="cal-events"></ul></div>
+          <div class="cal-day is-sat" data-date="2027-02-27"><span class="cal-date">27</span><ul class="cal-events"></ul></div>
+          <div class="cal-day is-sun" data-date="2027-02-28"><span class="cal-date">28</span><ul class="cal-events"></ul></div>
+          <div class="cal-day is-empty"></div>
+          <div class="cal-day is-empty"></div>
+          <div class="cal-day is-empty"></div>
+          <div class="cal-day is-empty"></div>
+          <div class="cal-day is-empty"></div>
+          <div class="cal-day is-empty"></div>
+        </div>
+      </section>
+
+      </div>
+
+      <div class="cal-dots" data-cal-dots></div>
+    </div>
+
+  </div>
+</main>
+
+<aside class="sidebar">
+  <button class="sidebar-close" aria-label="메뉴 닫기">✕</button>
+  <ul class="nav-list">
+    <li><a href="index.html"><span class="no">01</span>홈</a></li>
+    <li><a href="world.html"><span class="no">02</span>이상주의</a></li>
+    <li><a href="school.html"><span class="no">03</span>직성고등학교</a></li>
+    <li><a href="members.html"><span class="no">04</span>학생기록부</a></li>
+    <li><a href="calendar.html" class="active"><span class="no">05</span>학사 일정</a></li>
+    <li><a href="notices.html"><span class="no">06</span>공지사항</a></li>
+  </ul>
+</aside>
+
+<script src="js/script.js"></script>
+</body>
+</html>

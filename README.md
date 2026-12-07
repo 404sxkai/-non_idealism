@@ -9,9 +9,10 @@ index.html      01 홈 (커버 페이지, 사이드바 없음)
 world.html      02 이상주의
 school.html     03 직성고등학교 (위키 형식)
 members.html    04 학생기록부
-notices.html    05 안내사항
+calendar.html   05 학사 일정
+notices.html    06 공지사항
 css/style.css   공용 스타일
-js/script.js    모바일 메뉴 & 목차 강조 & 학생기록부 필터 스크립트
+js/script.js    모바일 메뉴 & 목차 강조 & 학생기록부 필터 & 달력 넘기기 스크립트
 ```
 
 ## GitHub Pages로 배포하기
@@ -36,5 +37,12 @@ js/script.js    모바일 메뉴 & 목차 강조 & 학생기록부 필터 스크
   `member-photo-placeholder` div를 `<img src="..." alt="이름">`으로
   바꾸고, 한글/한자 이름을 입력하면 캐릭터가 추가됩니다. NPC인지
   2학년인지에 따라 알맞은 `member-group` 블록에 넣어주세요.
-- **안내사항(05)**: `notices.html`의 `notice-item` 블록을 복사해
+- **학사 일정(05)**: `calendar.html`에서 원하는 날짜 칸
+  (`data-date="2027-01-05"`처럼 날짜가 적힌 칸)을 찾아
+  `<ul class="cal-events"></ul>` 안에
+  `<li class="cal-event">일정 이름</li>`을 넣으면 일정이 표시됩니다.
+  `is-key`를 붙이면 짙은 색으로 강조되고, `is-holiday`를 붙이면 공휴일처럼
+  날짜가 붉게 표시됩니다. 새 달을 추가하려면 `cal-month` 블록을 통째로
+  복사해 날짜를 바꾸면 되고, 넘기기 버튼과 점 표시는 자동으로 늘어납니다.
+- **공지사항(06)**: `notices.html`의 `notice-item` 블록을 복사해
   순번, 태그, 제목, 내용을 바꾸면 새 공지가 추가됩니다.
