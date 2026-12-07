@@ -1054,7 +1054,9 @@ hr.rule {
   vertical-align: -0.15em;
 }
 .wiki-see-also a {
+  font-weight: 700;
+  color: #324e59;
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }
-.wiki-see-also a:hover { color: var(--text-dim); }
+.wiki-see-also a:hover { opacity: 0.75; }
